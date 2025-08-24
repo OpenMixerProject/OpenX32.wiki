@@ -1,7 +1,8 @@
 Welcome to the OpenX32 wiki!
 
 # Hacking
-* [Serial Debug Interface via MIDI ports](https://github.com/xn--nding-jua/OpenX32/wiki/serial-debug-interface-via-MIDI-ports)
-* [Make internal sd card accessable](https://github.com/xn--nding-jua/OpenX32/wiki/Make-internal-sd-card-accessable-(tested-with-X32-Compact))
-* [Testmode](https://github.com/xn--nding-jua/OpenX32/wiki/Testmode)
+* [Serial Debug Interface via MIDI ports](https://github.com/OpenMixerProject/OpenX32/wiki/serial-debug-interface-via-MIDI-ports)
+* [Factory Serial Port Debug Interface](https://github.com/OpenMixerProject/OpenX32/wiki/Factory-Serial-Port-Debug-Interface)
+* [Make internal sd card accessable](https://github.com/OpenMixerProject/OpenX32/wiki/Make-internal-sd-card-accessable-(tested-with-X32-Compact))
+* [Testmode](https://github.com/OpenMixerProject/OpenX32/wiki/Testmode)
 
