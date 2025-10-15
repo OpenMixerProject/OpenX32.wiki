@@ -6,6 +6,7 @@
 * now gdbserver listens on port 10001
 
 # 2.) VSCode
+* install `gdb-multiarch` on your PC
 * install extension [Native Debug](https://marketplace.visualstudio.com/items?itemName=webfreak.debug)
 * create `launch.json`
 
